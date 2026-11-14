@@ -1,45 +1,55 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=150&section=header&text=Asm’o’Dan&fontColor=ffffff&fontSize=60&desc=Architect%20of%20Silence%20|%20Code%20Alchemist%20|%20Intent%20Interpreter&descSize=16&descAlignY=75" />
-</p
+# Даниил Гандапас (@Asm-o-Dan)
+
+**C# / .NET Backend Developer (Junior / Intern)**  
+Тирасполь (UTC+2) • Удалённая работа • Гражданин РФ (готов к дистанционному оформлению)
+
+[Портфолио](https://asm-o-dan.github.io/portfolio) • [Telegram (@Asm_o_Dan)](https://t.me/Asm_o_Dan) • [Email](mailto:dgandapas1@gmail.com)
 
 ---
 
-## 🧠 About Me
+## Обо мне
 
-- 🎓 Software Engineering student @ Tiraspol Institute of Physics and Technology
-- 💻 Backend Developer with a passion for scalable, layered architectures
-- 🧩 Specializes in **C#**, **CQRS**, **Clean Architecture**, **Vector Databases (Qdrant)**, **AI/NLP**
-- ⚙️ Builds Telegram bots, OCR pipelines, load-balanced systems, and data sync services
-- 🌐 Loves transforming abstract ideas into structured code
+Студент 3 курса бакалавриата по направлению «Программная инженерия» в ГОУ «ПГУ им. Т.Г. Шевченко» (аккредитован в РФ).
 
-> “I don’t just write code — I structure possibility.”
+Разрабатываю бэкенд на C# и .NET 8/9:
+- Серверные приложения и REST API на ASP.NET Core Web API.
+- Реляционные базы данных: PostgreSQL, миграции и запросы через Entity Framework Core и Dapper.
+- Фоновые задачи: Quartz.NET и BackgroundService.
+- Асинхронные очереди: RabbitMQ.
+- Контейнеризация сервисов через Docker и Docker Compose.
+- Базовый фронтенд: Vue.js 2 (SPA, Vue Router, SCSS).
 
----
-
-## 🛠️ Tech Stack
-
-- **Languages:** C#, Python, SQL  
-- **Architectures:** CQRS, Clean, Layered  
-- **Databases:** PostgreSQL, Qdrant, SQLite  
-- **Tools & Libs:** Tesseract, Telegram.Bot, EF Core, ASP.NET Core, Dapper  
-- **Other:** Git, Regex, JSON, REST, Markdown
+Практический опыт:
+- **DEX Technology** (Стажёр C# .NET): командная разработка по Agile/Scrum, ветвление по GitFlow в GitLab, покрытие логики тестами xUnit, прохождение Code Review.
+- **ITSkills Academy** (Преподаватель программирования): обучение студентов ООП, структурам данных и логике разработки.
 
 ---
 
-## 📡 Currently Exploring
+## Ключевые проекты
 
-- 🔍 Vector Search with Qdrant + NLP
-- 🧠 Natural Language to Code/Intent mapping
-- 🧰 Event-based systems & failover design
-- 📚 Writing smarter bots with context awareness
+| Проект | Стек | Описание |
+|---|---|---|
+| **[DrugsEngine](https://github.com/Asm-o-Dan/DrugsEngine)** | C#, .NET 8, ASP.NET Core, PostgreSQL, Quartz.NET, Docker | Серверная платформа агрегации фармацевтических данных с чистой слоистой архитектурой (Clean Architecture), CQRS и семантическим векторным поиском. |
+| **[Asia Capitals Quiz](https://github.com/Asm-o-Dan/Final_Work)** | Vue.js 2, Vue Router, JavaScript, SCSS | Одностраничное веб-приложение (SPA): интерактивный каталог 47 стран Азии с живым поиском и викторина на знание столиц. |
+| **[Charity Fund IS](https://github.com/Asm-o-Dan/charity-fund-is)** | C#, .NET 8, ADO.NET, MS SQL Server, SQLite | Информационная система учёта благотворительного фонда с ролевой моделью доступа и финансовыми отчётами. |
+| **[ITSkills English Hub](https://github.com/Asm-o-Dan/itskills-english-hub)** | JavaScript, HTML5, Web Speech API | Интерактивный веб-сервис с 3D-карточками и синтезом произношения IT-лексики для студентов академии. |
+| **[Lirix](https://github.com/Asm-o-Dan/lirix)** | Kotlin, Android SDK, Coroutines | Android-компаньон для синхронизации текстов песен и аккордов поверх медиаплееров. |
 
 ---
 
-## 📫 Contact
+## Технологический стек
 
-- **GitHub:** [Asm-o-Dan](https://github.com/Asm-o-Dan)
-- **Telegram:** [@SomeSimpleTag](https://t.me/SomeSimpleTag)
+- **Backend:** C#, .NET 8 / 9, ASP.NET Core Web API, Entity Framework Core, Dapper, LINQ, async/await
+- **Базы данных:** PostgreSQL, SQLite, MS SQL Server, Redis
+- **Фоновые задачи и очереди:** Quartz.NET, BackgroundService, RabbitMQ
+- **Тестирование:** xUnit, NUnit, Moq
+- **DevOps и инструменты:** Docker, Docker Compose, Git, GitLab CI/CD, Swagger / OpenAPI
+- **Frontend:** Vue.js 2, Vue Router, JavaScript, HTML5, SCSS
 
-<p align="center">
-  <em style="color:#777;">"Structure is freedom. Architecture is intention."</em>
-</p>
+---
+
+## Контакты
+
+- **Telegram:** [@Asm_o_Dan](https://t.me/Asm_o_Dan)
+- **Email:** [dgandapas1@gmail.com](mailto:dgandapas1@gmail.com)
+- **Сайт-портфолио:** [asm-o-dan.github.io/portfolio](https://asm-o-dan.github.io/portfolio)
