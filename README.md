@@ -29,11 +29,11 @@
 
 | Проект | Стек | Описание |
 |---|---|---|
-| **[DrugsEngine](https://github.com/Asm-o-Dan/DrugsEngine)** | C#, .NET 8, ASP.NET Core, PostgreSQL, Quartz.NET, Docker | Серверная платформа агрегации фармацевтических данных с чистой слоистой архитектурой (Clean Architecture), CQRS и семантическим векторным поиском. |
+| **[DrugsEngine](https://github.com/Asm-o-Dan/DrugsEngine)** | C#, .NET 8, ASP.NET Core, EF Core, PostgreSQL (pg_trgm), Kafka, OpenTelemetry, Docker | Каталог лекарств и цен в аптеках: фоновый сбор цен с сайтов двух аптечных сетей, сведение одного товара из разных сетей в одну карточку, API поиска с опечатками и аналогов. Clean Architecture, CQRS, outbox в Kafka, 130+ тестов (интеграционные — на PostgreSQL). Векторный поиск — в [Python-сервисе](https://github.com/Asm-o-Dan/DrugsEnginePythonService), клиент — [Next.js](https://github.com/Asm-o-Dan/DrugsEngine.Web). |
 | **[Asia Capitals Quiz](https://github.com/Asm-o-Dan/Final_Work)** | Vue.js 2, Vue Router, JavaScript, SCSS | Одностраничное веб-приложение (SPA): интерактивный каталог 47 стран Азии с живым поиском и викторина на знание столиц. |
 | **[Charity Fund IS](https://github.com/Asm-o-Dan/charity-fund-is)** | C#, .NET 8, ADO.NET, MS SQL Server, SQLite | Информационная система учёта благотворительного фонда с ролевой моделью доступа и финансовыми отчётами. |
 | **[ITSkills English Hub](https://github.com/Asm-o-Dan/itskills-english-hub)** | JavaScript, HTML5, Web Speech API | Интерактивный веб-сервис с 3D-карточками и синтезом произношения IT-лексики для студентов академии. |
-| **[Lirix](https://github.com/Asm-o-Dan/lirix)** | Kotlin, Android SDK, Coroutines | Android-компаньон для синхронизации текстов песен и аккордов поверх медиаплееров. |
+| **[Lirix](https://github.com/Asm-o-Dan/lirix)** | Kotlin, Jetpack Compose, Room, Coroutines | Open-source Android-приложение: синхронный текст и аккорды с автопрокруткой для трека из любого плеера (Spotify, Яндекс Музыка, VK Музыка). 24 релиза, CI, unit-тесты; подписанный каталог правил разбора сайтов (ECDSA). |
 
 ---
 
@@ -41,9 +41,10 @@
 
 - **Backend:** C#, .NET 8 / 9, ASP.NET Core Web API, Entity Framework Core, Dapper, LINQ, async/await
 - **Базы данных:** PostgreSQL, SQLite, MS SQL Server, Redis
-- **Фоновые задачи и очереди:** Quartz.NET, BackgroundService, RabbitMQ
+- **Фоновые задачи и очереди:** BackgroundService, Quartz.NET, Apache Kafka, RabbitMQ
 - **Тестирование:** xUnit, NUnit, Moq
-- **DevOps и инструменты:** Docker, Docker Compose, Git, GitLab CI/CD, Swagger / OpenAPI
+- **DevOps и инструменты:** Docker, Docker Compose, Git, GitLab CI/CD, GitHub Actions, Swagger / OpenAPI, OpenTelemetry
+- **Android:** Kotlin, Jetpack Compose, Room, Coroutines
 - **Frontend:** Vue.js 2, Vue Router, JavaScript, HTML5, SCSS
 
 ---
