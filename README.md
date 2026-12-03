@@ -20,8 +20,8 @@
 - Базовый фронтенд: Vue.js 2 (SPA, Vue Router, SCSS).
 
 Практический опыт:
-- **DEX Technology** (Стажёр C# .NET): командная разработка по Agile/Scrum, ветвление по GitFlow в GitLab, покрытие логики тестами xUnit, прохождение Code Review.
-- **ITSkills Academy** (Преподаватель программирования): обучение студентов ООП, структурам данных и логике разработки.
+- **DEX Technology** — практикум C# / .NET (сентябрь 2023 — июнь 2024): учебный Telegram-бот на ASP.NET Core, EF Core, PostgreSQL и Quartz.NET. Стажёр C# .NET (сентябрь — декабрь 2024): первая версия DrugsEngine — CQRS (MediatR), FluentValidation, EF Core, тесты xUnit, код-ревью.
+- **ITSkills Academy** (преподаватель программирования, с апреля 2025): курсы для детей 5–16 лет — Python, Scratch, веб-разработка, LEGO-робототехника.
 
 ---
 
