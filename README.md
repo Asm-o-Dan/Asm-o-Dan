@@ -33,7 +33,7 @@
 | **[Asia Capitals Quiz](https://github.com/Asm-o-Dan/Final_Work)** | Vue.js 2, Vue Router, JavaScript, SCSS | Одностраничное веб-приложение (SPA): интерактивный каталог 47 стран Азии с живым поиском и викторина на знание столиц. |
 | **[Charity Fund IS](https://github.com/Asm-o-Dan/charity-fund-is)** | C#, .NET 8, ADO.NET, MS SQL Server, SQLite | Информационная система учёта благотворительного фонда с ролевой моделью доступа и финансовыми отчётами. |
 | **[ITSkills English Hub](https://github.com/Asm-o-Dan/itskills-english-hub)** | JavaScript, HTML5, Web Speech API | Интерактивный веб-сервис с 3D-карточками и синтезом произношения IT-лексики для студентов академии. |
-| **[Lirix](https://github.com/Asm-o-Dan/lirix)** | Kotlin, Jetpack Compose, Room, Coroutines | Open-source Android-приложение: синхронный текст и аккорды с автопрокруткой для трека из любого плеера (Spotify, Яндекс Музыка, VK Музыка). 24 релиза, CI, unit-тесты; подписанный каталог правил разбора сайтов (ECDSA). |
+| **[Lirix](https://github.com/Asm-o-Dan/lirix)** | Kotlin, Jetpack Compose, Room, Coroutines | Open-source Android-приложение: синхронный текст и аккорды с автопрокруткой для трека из любого плеера (Spotify, Яндекс Музыка, VK Музыка). 13 версий, CI, 200+ unit-тестов; подписанный каталог правил разбора сайтов (ECDSA). |
 
 ---
 
